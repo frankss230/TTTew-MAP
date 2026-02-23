@@ -331,7 +331,6 @@ const Location = () => {
                         zoomControl: false,
                         heading: heading, // Dynamic Heading
                         tilt: 45, // 3D Perspective
-                        padding: padding, // Offset for bottom sheet
                         mapTypeId: mapType,
                         gestureHandling: "greedy",
                     }}
